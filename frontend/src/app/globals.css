@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-[#0f172a] text-slate-100;
+  }
+
+  * {
+    @apply border-surface-border;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-card;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-muted rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-card border border-surface-border rounded-xl p-6;
+  }
+
+  .btn-primary {
+    @apply bg-brand-500 hover:bg-brand-600 text-white font-semibold px-4 py-2 rounded-lg
+           transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2
+           focus:ring-offset-surface;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-card hover:bg-surface-border text-slate-200 font-medium px-4 py-2
+           rounded-lg border border-surface-border transition-all duration-200
+           disabled:opacity-50 focus:outline-none focus:ring-2 focus:ring-brand-400;
+  }
+
+  .btn-danger {
+    @apply bg-red-900/40 hover:bg-red-900/70 text-red-300 font-medium px-4 py-2
+           rounded-lg border border-red-800 transition-all duration-200;
+  }
+
+  .input {
+    @apply bg-surface-card border border-surface-border text-slate-100 rounded-lg px-3 py-2
+           focus:outline-none focus:ring-2 focus:ring-brand-400 focus:border-brand-400
+           placeholder-slate-500 transition-colors w-full;
+  }
+
+  .label {
+    @apply text-sm font-medium text-slate-400 mb-1 block;
+  }
+
+  .badge-risk-high {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold
+           bg-red-900/60 text-red-300 border border-red-700;
+  }
+
+  .badge-risk-medium {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold
+           bg-amber-900/60 text-amber-300 border border-amber-700;
+  }
+
+  .badge-risk-low {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold
+           bg-emerald-900/60 text-emerald-300 border border-emerald-700;
+  }
+
+  .page-header {
+    @apply text-2xl font-bold text-slate-100 mb-1;
+  }
+
+  .page-subtitle {
+    @apply text-slate-400 text-sm;
+  }
+}

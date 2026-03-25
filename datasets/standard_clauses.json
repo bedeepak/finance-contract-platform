@@ -1,0 +1,72 @@
+{
+  "indemnity": {
+    "standard": "Each party (the 'Indemnifying Party') shall indemnify, defend, and hold harmless the other party and its officers, directors, employees, and agents (collectively, 'Indemnified Parties') from and against any third-party claims, damages, losses, and expenses, including reasonable attorneys' fees, arising out of or resulting from the Indemnifying Party's (i) breach of this Agreement, (ii) negligence or willful misconduct, or (iii) infringement of any third-party intellectual property rights. The Indemnified Party shall promptly notify the Indemnifying Party of any claim and shall cooperate in the defense thereof. The Indemnifying Party shall have sole control over the defense and settlement of any claim, provided that no settlement shall impose any obligation on the Indemnified Party without prior written consent.",
+    "strict": "Customer shall indemnify, defend, and hold harmless Vendor and its affiliates from and against any and all claims, liabilities, damages, losses, costs, and expenses (including reasonable legal fees) arising from or relating to: (a) Customer's use of the Services; (b) Customer's breach of any representation, warranty, or obligation under this Agreement; (c) any claim by a third party arising from Customer-provided content or data; or (d) Customer's violation of any applicable laws or regulations. This indemnification obligation shall be unlimited in scope and shall survive termination of this Agreement.",
+    "lenient": "Customer shall indemnify Vendor for direct damages only, arising from Customer's gross negligence or willful misconduct in using the Services, provided that such indemnification shall not exceed the total fees paid by Customer in the 12 months preceding the claim. Vendor shall promptly notify Customer of any such claim. This indemnification does not cover indirect, consequential, or speculative damages.",
+    "keywords": ["indemnify", "hold harmless", "defend", "third-party claims", "gross negligence", "willful misconduct"],
+    "risk_rules": {
+      "high_indicators": ["unlimited", "all claims", "any and all", "sole responsibility", "without limit"],
+      "low_indicators": ["capped", "limited to", "direct damages only", "gross negligence only"]
+    }
+  },
+  "sla": {
+    "standard": "Vendor guarantees that the Services will be available 99.9% of the time in any given calendar month, excluding scheduled maintenance windows (communicated at least 48 hours in advance). Availability is measured as: (Total Minutes - Downtime Minutes) / Total Minutes x 100. In the event the Services fail to meet the availability commitment, Customer shall be entitled to service credits calculated as follows: below 99.9% but above 99.0%: 10% of monthly fees; below 99.0% but above 95.0%: 25% of monthly fees; below 95.0%: 50% of monthly fees. Service credits shall be Customer's sole and exclusive remedy for availability failures.",
+    "strict": "Vendor guarantees 99.99% monthly uptime. Any downtime below this threshold entitles Customer to credits of 100% of the monthly fee for each hour of excess downtime. Vendor shall respond to critical incidents within 15 minutes and resolve within 4 hours. Failure to meet these response times shall result in additional credits of 5% of monthly fees per missed SLA instance. Customer may terminate immediately if monthly uptime falls below 95% in any three consecutive months.",
+    "lenient": "Vendor will use commercially reasonable efforts to maintain Service availability. Vendor targets 99% monthly uptime but does not guarantee any specific availability level. In the event of extended outages (more than 24 consecutive hours), Customer may request a pro-rated credit for the affected period. Such credits shall be the sole remedy for Service unavailability.",
+    "keywords": ["service level", "uptime", "availability", "SLA", "service credits", "downtime", "response time"],
+    "risk_rules": {
+      "high_indicators": ["sole remedy", "no credits", "commercially reasonable", "no guarantee"],
+      "low_indicators": ["99.9%", "credits up to 50%", "right to terminate", "defined response times"]
+    }
+  },
+  "termination": {
+    "standard": "Either party may terminate this Agreement for material breach upon 30 days written notice to the breaching party, provided that the breaching party fails to cure such breach within the 30-day notice period. Either party may terminate this Agreement for convenience upon 90 days written notice to the other party. Upon termination, each party shall promptly return or destroy the other party's confidential information, and all outstanding fees through the termination date shall become immediately due and payable. Sections relating to confidentiality, limitation of liability, and indemnification shall survive termination.",
+    "strict": "Vendor may terminate this Agreement immediately upon written notice if: (i) Customer fails to pay any amount when due; (ii) Customer materially breaches any provision of this Agreement; (iii) Customer becomes insolvent or files for bankruptcy; or (iv) Customer violates any applicable law in connection with the Services. Customer may only terminate for convenience with 6 months written notice and payment of all fees that would have been owed through the original term.",
+    "lenient": "Either party may terminate this Agreement with 30 days written notice for any reason. Upon termination for cause due to an uncured material breach (with a 60-day cure period), the terminating party shall be entitled to a pro-rated refund of any prepaid unused fees. Vendor shall provide reasonable transition assistance for up to 60 days post-termination at no additional charge.",
+    "keywords": ["termination", "terminate", "notice period", "cure period", "material breach", "for convenience", "effective date"],
+    "risk_rules": {
+      "high_indicators": ["immediately", "no cure period", "without notice", "6 months notice", "no refund"],
+      "low_indicators": ["30 days", "60-day cure", "mutual", "transition assistance", "pro-rated refund"]
+    }
+  },
+  "liability": {
+    "standard": "In no event shall either party be liable to the other for any indirect, incidental, special, consequential, exemplary, or punitive damages, including but not limited to loss of profits, loss of data, or business interruption, regardless of the theory of liability and whether or not advised of the possibility of such damages. Each party's aggregate liability arising out of or related to this Agreement shall not exceed the greater of (a) the total fees paid or payable by Customer in the 12 months preceding the claim giving rise to liability, or (b) $100,000. The foregoing limitations shall not apply to (i) a party's gross negligence or willful misconduct, (ii) death or personal injury caused by a party's negligence, or (iii) a party's breach of confidentiality obligations.",
+    "strict": "Vendor's total liability under this Agreement shall not exceed $10,000 regardless of the nature of the claim. Vendor shall not be liable for any indirect, consequential, special, or exemplary damages under any circumstances. Customer assumes all risk for the use of the Services and agrees that Vendor's liability for any cause whatsoever shall be limited to amounts already paid. This limitation applies even if Vendor has been advised of the possibility of such damages.",
+    "lenient": "Neither party limits liability for death or personal injury caused by negligence, fraud, or fraudulent misrepresentation. Subject to the foregoing, each party's aggregate liability is limited to the total fees paid in the prior 12 months, but this cap shall not apply to breaches of confidentiality or intellectual property infringement, where liability shall be limited to twice the fees paid. Neither party excludes liability for direct damages.",
+    "keywords": ["liability", "limitation", "consequential damages", "aggregate liability", "cap", "in no event", "shall not exceed"],
+    "risk_rules": {
+      "high_indicators": ["unlimited", "no cap", "$10,000 cap", "not liable for direct damages", "assume all risk"],
+      "low_indicators": ["mutual cap", "fees paid", "carve-outs for negligence", "exceptions for confidentiality"]
+    }
+  },
+  "confidentiality": {
+    "standard": "Each party agrees to maintain the confidentiality of the other party's Confidential Information using at least the same degree of care it uses to protect its own confidential information, but no less than reasonable care. 'Confidential Information' means any non-public information disclosed by one party to the other that is designated as confidential or that reasonably should be understood to be confidential given the nature of the information. Confidential Information does not include information that: (i) is or becomes publicly available through no fault of the receiving party; (ii) was known to the receiving party prior to disclosure; (iii) is independently developed by the receiving party without use of Confidential Information; or (iv) is required to be disclosed by law or court order, provided prompt written notice is given. The receiving party shall return or certifiably destroy all Confidential Information within 30 days of written request or termination. These obligations shall survive termination for a period of 5 years.",
+    "strict": "All information disclosed between the parties is deemed Confidential Information and shall be protected in perpetuity with no expiration of confidentiality obligations. Recipient may not disclose Confidential Information to any third party under any circumstances without prior written consent, including legal disclosures. Recipient shall store all Confidential Information in air-gapped systems with no internet connectivity. Any breach shall constitute grounds for immediate termination and entitle Disclosing Party to unlimited injunctive relief and damages.",
+    "lenient": "Each party shall use reasonable care to protect the other's Confidential Information. Confidentiality obligations apply for 2 years from disclosure. Standard carve-outs apply for publicly available information, independent development, and prior knowledge. Parties may disclose to employees and contractors on a need-to-know basis without prior approval.",
+    "keywords": ["confidential", "confidentiality", "non-disclosure", "proprietary", "trade secret", "NDA", "return or destroy"],
+    "risk_rules": {
+      "high_indicators": ["perpetual", "unlimited damages", "no exceptions", "air-gapped"],
+      "low_indicators": ["5-year term", "return or destroy", "standard carve-outs", "reasonable care"]
+    }
+  },
+  "renewal": {
+    "standard": "This Agreement shall commence on the Effective Date and continue for an initial term of one (1) year ('Initial Term'). Unless either party provides written notice of non-renewal at least 90 days prior to the end of the then-current term, this Agreement shall automatically renew for successive one-year terms ('Renewal Terms') at the same terms and conditions. Fees for Renewal Terms shall not increase by more than 5% over the prior term without Customer's written consent. Either party may terminate at the end of any term by providing timely non-renewal notice.",
+    "strict": "This Agreement automatically renews for successive two-year terms unless Customer provides at least 180 days written notice of non-renewal. Vendor may increase fees for Renewal Terms by up to 15% annually without Customer consent. If Customer fails to provide timely non-renewal notice, Customer is obligated to pay all fees for the entire Renewal Term regardless of early termination.",
+    "lenient": "This Agreement shall renew only upon mutual written agreement of the parties at least 30 days before expiration. Renewal pricing shall be negotiated in good faith, with fees not to exceed 3% above the prior term. Customer shall have no obligation to renew and may allow the Agreement to expire without penalty.",
+    "keywords": ["renewal", "auto-renewal", "automatic renewal", "renew", "successive term", "notice of non-renewal"],
+    "risk_rules": {
+      "high_indicators": ["180 days notice", "15% price increase", "two-year renewal", "obligated to pay full term"],
+      "low_indicators": ["mutual agreement", "3% cap", "90 days notice", "no obligation to renew"]
+    }
+  },
+  "payment_terms": {
+    "standard": "Customer shall pay all undisputed invoices within 30 days of the invoice date. All fees are exclusive of taxes, which shall be the sole responsibility of Customer. Invoices not paid within 30 days shall accrue late charges at the rate of 1.5% per month (18% per annum) or the maximum rate permitted by law, whichever is lower. Customer shall notify Vendor in writing of any disputed invoice within 15 days of receipt, specifying the disputed amounts. Late charges shall not accrue on disputed amounts pending good-faith resolution. Vendor reserves the right to suspend Services for invoices overdue by more than 45 days, upon 10 days prior written notice.",
+    "strict": "All fees are due immediately upon invoice and are non-refundable under all circumstances. Late payments shall incur a penalty of 5% per month plus collection costs and attorney fees. Customer authorizes Vendor to charge Customer's payment method on file automatically. Failure to maintain a valid payment method constitutes material breach. All prices are subject to change at Vendor's sole discretion with 30 days notice.",
+    "lenient": "Customer shall pay all invoices within 60 days of receipt. Customer may dispute invoices in good faith within 30 days. Disputed amounts shall be placed in escrow pending resolution. Late charges of 0.5% per month apply to undisputed overdue amounts only. Prepaid fees are refundable on a pro-rated basis if services are terminated early. Customer may request payment plans for amounts over $50,000.",
+    "keywords": ["payment", "invoice", "fees", "late payment", "due date", "net 30", "billing", "overdue"],
+    "risk_rules": {
+      "high_indicators": ["immediately due", "non-refundable", "5% per month", "sole discretion pricing", "net 7"],
+      "low_indicators": ["net 60", "escrow for disputes", "0.5% per month", "refundable prepaid", "payment plans"]
+    }
+  }
+}

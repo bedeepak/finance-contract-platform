@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "title": "SaaS Enterprise Agreement - High Risk",
+    "text": "INDEMNIFICATION: Customer shall indemnify, defend, and hold harmless Vendor and its affiliates from any and all claims, losses, damages, liabilities, and expenses including attorneys' fees arising from or related to Customer's use of the platform without any limitation on scope or amount.\n\nSERVICE LEVELS: Vendor will use commercially reasonable efforts to maintain service availability. No specific uptime guarantee is provided and service credits shall not be available for any downtime.\n\nTERMINATION: Vendor may terminate this Agreement immediately without notice or cure period if Customer breaches any provision of this Agreement.\n\nLIABILITY: Vendor's total liability shall not exceed $10,000 regardless of the nature or severity of the claim. Customer assumes all risk for the use of Services.\n\nPAYMENT TERMS: All fees are due immediately upon invoice issuance. Fees are non-refundable under all circumstances. Late payments shall incur a penalty of 5% per month plus reasonable collection costs and attorney fees.\n\nRENEWAL: This Agreement automatically renews for successive two-year terms. Customer must provide 180 days written notice of non-renewal. Fees shall increase by 15% per renewal term without Customer consent.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": "high", "present": true},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": "high", "present": true},
+      "confidentiality": {"risk": null, "present": false},
+      "renewal": {"risk": "high", "present": true},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": ["confidentiality"]
+  },
+  {
+    "id": 2,
+    "title": "Software License Agreement - Balanced",
+    "text": "MUTUAL INDEMNIFICATION: Each party shall indemnify and hold harmless the other party from third-party claims arising from its own gross negligence or willful misconduct. Indemnification obligations shall be capped at the total fees paid in the preceding 12 months.\n\nSERVICE LEVEL AGREEMENT: Vendor guarantees 99.9% monthly uptime. For each month where uptime falls below 99.9%, Customer shall receive service credits equal to 10% of monthly fees per percentage point below the SLA target.\n\nTERMINATION: Either party may terminate this Agreement for material breach upon 30 days written notice, provided the breaching party fails to cure such breach within the 30-day notice period. Termination for convenience requires 90 days written notice.\n\nLIMITATION OF LIABILITY: In no event shall either party be liable for indirect, incidental, or consequential damages. Each party's aggregate liability shall not exceed the total fees paid in the 12 months preceding the claim.\n\nCONFIDENTIALITY: Each party shall maintain confidentiality of the other's Confidential Information for a period of 5 years following disclosure. Standard carve-outs apply. Upon termination, all Confidential Information shall be returned or destroyed within 30 days.\n\nPAYMENT TERMS: Customer shall pay undisputed invoices within 30 days. Late charges of 1.5% per month apply to overdue undisputed amounts. Customer may dispute invoices in writing within 15 days of receipt.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "medium", "present": true},
+      "liability": {"risk": "medium", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["renewal"]
+  },
+  {
+    "id": 3,
+    "title": "Vendor Services Contract - Missing Key Clauses",
+    "text": "SERVICES: The Vendor agrees to provide consulting services as described in the Statement of Work.\n\nPAYMENT TERMS: Customer agrees to pay net 7 days from invoice date. All fees are non-refundable. Interest of 2% per month applies to overdue amounts.\n\nTERMINATION: The client may terminate this agreement immediately without notice or cause. The vendor may terminate with 30 days notice.\n\nCONFIDENTIALITY: All information shared shall be kept confidential in perpetuity without any expiry date. The receiving party shall have no right to return or destroy confidential information at any time.",
+    "labels": {
+      "indemnity": {"risk": null, "present": false},
+      "sla": {"risk": null, "present": false},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "high", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": ["indemnity", "sla", "liability", "renewal"]
+  },
+  {
+    "id": 4,
+    "title": "Cloud Services Agreement - Strong Protections",
+    "text": "INDEMNIFICATION: Each party agrees to mutual indemnification for intellectual property infringement only, capped at fees paid in the last 12 months. Indemnifying party retains control of defense with consent required for settlement.\n\nSERVICE LEVELS: Vendor commits to 99.9% monthly uptime. Service credits of 25% of monthly fees for each 1% below 99.9%. Customer may terminate if three SLA breaches occur in any 90-day rolling period.\n\nTERMINATION: Either party may terminate for cause with 60-day written notice and 60-day cure period. Termination for convenience requires 90 days notice. Vendor shall provide 60 days transition assistance at no charge upon termination.\n\nLIMITATION OF LIABILITY: Mutual cap at fees paid in prior 12 months. Exclusion of consequential damages applies except for confidentiality breaches and IP infringement.\n\nCONFIDENTIALITY: Five-year confidentiality period post-disclosure. Return or destroy within 30 days on request. Industry-standard security measures required.\n\nAUTO-RENEWAL: Agreement renews for one-year terms unless 90 days written notice of non-renewal is provided. Fee increases capped at 5% per year.\n\nPAYMENT TERMS: Net 60 days from invoice. Dispute process: 30 days to dispute in writing. Grace period of 15 days before late fees apply. Late charges of 1% per month on undisputed overdue amounts.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "low", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 5,
+    "title": "Data Processing Agreement - Mixed Risk",
+    "text": "INDEMNIFICATION: Vendor shall indemnify Customer for any third-party claims arising from Vendor's processing of personal data, including any regulatory fines. Customer shall indemnify Vendor for any claims arising from Customer-provided data without limitation.\n\nSERVICE LEVELS: Vendor targets 99.5% monthly availability. Service credits limited to 10% of monthly fees. Credits are the sole remedy for any downtime.\n\nTERMINATION FOR CAUSE: Either party may terminate for material breach upon 30 days notice with 30-day cure period.\n\nLIABILITY: Neither party excludes liability for death or personal injury. Subject to that, aggregate liability is capped at EUR 500,000 or total fees paid, whichever is greater. Consequential damages excluded except for data breach events.\n\nCONFIDENTIALITY AND DATA PROTECTION: Confidential information defined broadly. 3-year confidentiality term post-termination. Data processing obligations survive indefinitely per GDPR requirements.\n\nPAYMENT: Net 30 days. Late payment interest at 1.5% per month. 15-day dispute window.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": "medium", "present": true},
+      "termination": {"risk": "medium", "present": true},
+      "liability": {"risk": "medium", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["renewal"]
+  },
+  {
+    "id": 6,
+    "title": "Platform License - Extreme Vendor Bias",
+    "text": "INDEMNIFICATION: Customer shall defend, indemnify, and hold harmless Vendor from any and all claims, including any third-party claims, arising from Customer's use of the platform. There shall be no limit on the amount of indemnification Customer is obligated to provide. Customer shall be solely responsible for all claims.\n\nSERVICE LEVELS: No uptime commitments are made. Service may be interrupted at any time at Vendor's discretion for maintenance or otherwise. No service credits shall be provided for any outages.\n\nTERMINATION: Vendor may terminate this Agreement immediately without notice for any reason. Customer may terminate with 12 months advance written notice.\n\nLIABILITY: Vendor shall not be liable for any damages whatsoever, whether direct, indirect, consequential, incidental, or punitive, arising from use of the platform. Vendor's total liability is limited to zero.\n\nCONFIDENTIALITY: Customer must keep all Vendor information confidential indefinitely and in perpetuity, including all pricing, functionality, and existence of this Agreement. Vendor has no confidentiality obligations.\n\nRENEWAL: Agreement automatically renews for 3-year terms. Customer must provide 365 days prior written notice of non-renewal.\n\nPAYMENT: Payment due within 7 days of invoice. No disputes permitted. All fees are non-refundable. Price may increase by any amount at Vendor's discretion.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": "high", "present": true},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": "high", "present": true},
+      "confidentiality": {"risk": "high", "present": true},
+      "renewal": {"risk": "high", "present": true},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": []
+  },
+  {
+    "id": 7,
+    "title": "Managed IT Services Agreement",
+    "text": "1. INDEMNITY CLAUSE\nVendor shall indemnify Customer for claims arising from Vendor's negligence or breach. Customer shall indemnify Vendor for claims arising from Customer's misuse. Both indemnification obligations are capped at USD 250,000 or total fees paid, whichever is lower.\n\n2. SERVICE LEVEL AGREEMENT\nVendor guarantees 99.9% uptime. Response time for critical issues: 1 hour. Resolution time for critical issues: 4 hours. Service credits: 10% monthly fees per breach, up to 30% per month. Repeated breaches (3+ per quarter) entitle Customer to terminate.\n\n3. CONFIDENTIALITY\nBoth parties shall maintain confidentiality for 5 years post-termination. Return or certify destruction within 14 days. Each party implements ISO 27001 security controls.\n\n4. PAYMENT\nNet 30 days. 1.5% monthly late charge. 15-day dispute window. Suspension after 60 days overdue with 10 days notice.\n\n5. LIMITATION OF LIABILITY\nMutual cap at total fees paid in preceding 12 months. Consequential damages excluded. Carve-outs for confidentiality and gross negligence.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": null, "present": false},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["termination", "renewal"]
+  },
+  {
+    "id": 8,
+    "title": "Financial Data Feed Agreement",
+    "text": "INDEMNIFICATION PROVISIONS\nEach party shall indemnify the other for losses arising from its own breach of this Agreement or negligence, limited to direct damages only and capped at amounts paid in the prior year.\n\nSERVICE AVAILABILITY\nData feed shall be available 99.5% of the time excluding weekends and holidays. Credits of 5% of monthly fees for each 0.5% below target. Credits are sole remedy.\n\nTERMINATION RIGHTS\nEither party may terminate for material breach with 45-day notice and 45-day cure period. Either party may terminate for convenience with 90 days notice.\n\nCONFIDENTIAL INFORMATION\nAll market data, algorithms, and customer lists are confidential. 7-year confidentiality period. Return or destroy upon request within 30 days.\n\nPAYMENT SCHEDULE\nMonthly invoices, due net 30. Disputes in writing within 20 days. Late fee 1% per month. No auto-suspension without 30 days prior notice.\n\nAUTO-RENEWAL\nAgreement renews annually. 60-day non-renewal notice required. Price increases capped at CPI plus 2%.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "medium", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["liability"]
+  },
+  {
+    "id": 9,
+    "title": "Software Development Agreement - Startup Client",
+    "text": "WORK FOR HIRE AND IP: All deliverables created by Developer shall be works made for hire owned by Client. Developer indemnifies Client against any IP infringement claims from third parties related to deliverables.\n\nCONFIDENTIALITY: Developer shall keep all Client information confidential for a period of 5 years. Standard exceptions apply. Developer shall return all confidential materials upon project completion.\n\nPAYMENT: Client shall pay milestone payments within 14 days of milestone acceptance. Late payments incur 2% monthly interest. All fees are non-refundable once milestone is accepted.\n\nTERMINATION: Client may terminate for convenience with 30 days notice and payment of all work completed to date. Developer may terminate for non-payment after 15 days overdue with 5 days written notice.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": null, "present": false},
+      "termination": {"risk": "medium", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["sla", "liability", "renewal"]
+  },
+  {
+    "id": 10,
+    "title": "Enterprise Software Subscription - Well Balanced",
+    "text": "ARTICLE 8: INDEMNIFICATION\nEach party (Indemnifying Party) will indemnify, defend, and hold harmless the other party (Indemnified Party) and its representatives against any third-party claims arising from: (a) Indemnifying Party's material breach of this Agreement; (b) Indemnifying Party's negligence or willful misconduct; or (c) in the case of Vendor, infringement of a third-party intellectual property right by the Software. Indemnification is capped at total fees paid in the prior 12 months.\n\nARTICLE 9: SERVICE LEVEL AGREEMENT\nVendor guarantees 99.9% monthly uptime, measured over each calendar month. Scheduled maintenance excluded with 48-hour notice. Credits: 99.9-99.5%: 10%, 99.5-99.0%: 25%, below 99.0%: 50% of monthly recurring charge. Three breaches in 12 months: Customer may terminate with 30 days notice.\n\nARTICLE 10: CONFIDENTIALITY\nFive-year mutual confidentiality obligation. Standard carve-outs. ISO 27001 security requirements. Return or destroy within 30 days of request. Obligations survive termination for the specified period.\n\nARTICLE 11: LIMITATION OF LIABILITY\nMutual aggregate cap at 12 months fees. Consequential damages excluded. Exceptions: (i) confidentiality breaches, (ii) IP infringement, (iii) death/personal injury. Insurance requirements included.\n\nARTICLE 12: TERMINATION\nFor cause: 30-day notice plus 30-day cure. For convenience: 90-day notice. Upon termination, Vendor provides 60-day data export assistance. Surviving provisions enumerated.\n\nARTICLE 13: AUTO-RENEWAL\nOne-year auto-renewal. 90-day non-renewal notice. Fee increase cap: 5% or CPI, whichever is lower.\n\nARTICLE 14: PAYMENT TERMS\nNet 30 days. 1.5% monthly late charge. 15-day dispute window. Escrow for disputed amounts. Suspension: 45 days overdue with 10-day notice.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 11,
+    "title": "Telecom Services Agreement",
+    "text": "INDEMNITY: Customer shall indemnify Vendor for any claims arising from Customer's use of services or violation of acceptable use policy. Vendor limits its indemnity obligations to IP infringement in core network equipment.\n\nSERVICE LEVELS: Network availability guaranteed at 99.9% monthly. Credits of 10% for each 1% below target. Mean time to repair critical outages: 4 hours.\n\nTERMINATION: Either party may terminate for cause with 30-day notice and 30-day cure period. Early termination fee applies for termination for convenience: remaining contract value minus 20%.\n\nCONFIDENTIALITY: 3-year confidentiality period. Customer data protected per applicable data protection laws.\n\nPAYMENT: Monthly billing, net 30 days. Late fee 1.5%/month. AutoPay discount of 2%.\n\nRENEWAL: Annual auto-renewal with 60-day opt-out notice.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "medium", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "medium", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["liability"]
+  },
+  {
+    "id": 12,
+    "title": "Professional Services Master Agreement",
+    "text": "SECTION 7. INDEMNIFICATION\nVendor shall defend, indemnify, and hold harmless Client from third-party claims alleging infringement of patents, copyrights, or trade secrets by the Deliverables, capped at USD 1 million.\n\nSECTION 8. LIMITATION OF LIABILITY\nNeither party shall be liable for indirect, consequential, or punitive damages. Aggregate liability capped at greater of fees paid in prior 12 months or USD 500,000. Carve-outs for confidentiality, fraud, and willful misconduct.\n\nSECTION 9. CONFIDENTIALITY\nFive-year mutual confidentiality. Standard carve-outs. Return or destroy within 14 days of termination. Data security requirements specified.\n\nSECTION 10. TERMINATION\nFor cause: 30-day notice with cure period. For convenience: 60-day notice with payment of work completed. Upon termination Vendor provides transition support for 60 days.\n\nSECTION 11. PAYMENT\nNet 45 days. 1.5% monthly late interest. Dispute window: 30 days. Undisputed amounts only subject to suspension after 60 days overdue.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": null, "present": false},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": ["sla", "renewal"]
+  },
+  {
+    "id": 13,
+    "title": "Insurance Technology Platform Agreement",
+    "text": "MUTUAL INDEMNIFICATION: Each party shall indemnify the other for direct damages arising solely from its own negligence, willful misconduct, or material breach. Indemnification capped at 12 months fees.\n\nUPTIME GUARANTEE: 99.99% monthly availability SLA for core processing functions. Credits: 1% monthly fee per hour of excess downtime beyond 4.4 minutes/month. Right to terminate if annual uptime falls below 99.5%.\n\nTERMINATION: 30-day mutual notice for cause with 30-day cure. 90-day notice for convenience. All prepaid fees refunded pro-rata upon Vendor-initiated termination for convenience.\n\nLIABILITY CAP: Each party's liability capped at fees paid in prior 12 months. Consequential damage exclusion with carve-outs for willful misconduct and confidentiality breach.\n\nCONFIDENTIALITY: 5-year term post-disclosure. Return or destroy obligation. SOC 2 Type II compliance required.\n\nRENEWAL: Annual renewal. 90-day opt-out notice. Fee increases capped at 4% per renewal year.\n\nINVOICING: Net 30. 1.5% monthly late fee. 15-day dispute window. Escrow mechanism for disputes.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 14,
+    "title": "Open Source Wrapper Agreement - Risky",
+    "text": "INDEMNITY: You agree to indemnify us for any and all claims that arise from your use of the software, including claims from third parties for any reason whatsoever. Your indemnification obligations are unlimited and you are solely responsible for all legal fees.\n\nTERMINATION: We may terminate your access immediately and without notice at any time for any reason in our sole discretion.\n\nCONFIDENTIALITY: You agree to keep the terms of this agreement confidential indefinitely. This includes any information you receive about our systems, processes, or business.\n\nPAYMENT: Payment is due immediately upon invoice. No refunds are available. We reserve the right to change pricing without notice.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": null, "present": false},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "high", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": ["sla", "liability", "renewal"]
+  },
+  {
+    "id": 15,
+    "title": "Banking Software Integration Agreement",
+    "text": "INDEMNIFICATION: Mutual indemnification for third-party claims arising from each party's negligence or breach. IP indemnification capped at USD 2 million. General indemnification capped at contract value.\n\nSERVICE LEVEL: 99.95% availability for banking hours (6am-10pm local time). Emergency maintenance procedure defined. Credits: 25% monthly for each breach. Escalation to termination right after 3 breaches in 6 months.\n\nTERMINATION: 30-day cure period for material breach, 60-day notice thereafter. 6-month notice for convenience. Mandatory data transition for 90 days post-termination.\n\nLIABILITY: Cap at greater of fees in prior 12 months or USD 1,000,000. Consequential exclusion except for willful misconduct and regulatory violations.\n\nCONFIDENTIALITY: 7-year term. Return or destroy within 10 business days. Bank-grade security standards required.\n\nRENEWAL: 3-year initial term, annual renewals with 120-day notice. Price increases limited to 3% per annum.\n\nPAYMENT: Net 30 days. 1% late charge. 30-day dispute window. Regulatory audit cooperation.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "low", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 16,
+    "title": "Marketing Analytics SaaS",
+    "text": "Indemnification: Customer shall indemnify Vendor against all claims arising from Customer data, including claims that Customer data violates third-party rights. Vendor's indemnification is limited to software defects only and capped at last 3 months fees.\n\nService Levels: Best efforts uptime. No specific guarantee or credits offered.\n\nTermination: Either party may terminate for convenience with 30 days notice. No cure period for breach.\n\nConfidentiality: Mutual 3-year confidentiality. Each party may share with employees on need-to-know basis.\n\nPayment: Monthly subscription, net 30. Automatic renewal each month. No refunds for partial months.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": "high", "present": true},
+      "termination": {"risk": "medium", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": ["liability", "renewal"]
+  },
+  {
+    "id": 17,
+    "title": "Cybersecurity Services Agreement",
+    "text": "INDEMNIFICATION: Vendor shall indemnify Customer for claims arising from Vendor's negligence or breach of security obligations. Capped at USD 5,000,000 per incident. Customer indemnifies Vendor for Customer's provision of false security information.\n\nSLA: 99.9% uptime for monitoring services. Mean time to detect threats: under 15 minutes. Mean time to respond: under 1 hour. Credits of 20% monthly per SLA breach.\n\nCONFIDENTIALITY: All security information is highly sensitive. 10-year confidentiality term. Government-grade security controls required. Return or destroy within 5 business days.\n\nTERMINATION: 30-day mutual notice with 30-day cure. 90-day convenience termination. 180-day data retention post-termination for forensic purposes.\n\nLIABILITY: Cap at higher of USD 5,000,000 or 12 months fees. Carve-outs for intentional misconduct and regulatory violations. Security breach liability uncapped.\n\nPAYMENT: Net 30 days. Incident response costs billed separately at cost. 1.5% late fee.\n\nAUTO-RENEWAL: Annual renewal, 90-day opt-out. Price increases limited to 5% per year.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 18,
+    "title": "Healthcare Data Platform Agreement",
+    "text": "INDEMNIFICATION: Each party shall indemnify the other for HIPAA violations and data breach incidents attributable to their negligence. Indemnification capped at greater of USD 2,000,000 or insurance coverage maintained.\n\nSERVICE LEVELS: 99.9% uptime for clinical systems. Emergency downtime procedure: 15-minute response. Scheduled maintenance: max 4 hours/month. Credits: 10% monthly for each 0.5% below target.\n\nTERMINATION: Material breach: 30-day notice + 30-day cure. Convenience: 90 days. Post-termination data destruction within 30 days per HIPAA requirements.\n\nCONFIDENTIALITY AND PHI: 10-year obligation for PHI per HIPAA. Standard business associate agreement incorporated by reference.\n\nLIABILITY: Cap at USD 2,000,000 or 12 months fees (higher of two). PHI breach liability may exceed cap per regulatory requirements.\n\nPAYMENT TERMS: Net 30 days. Dispute window 20 days. 1% monthly late fee. Critical system credits applied to next invoice.\n\nRENEWAL: Annual with 90-day non-renewal notice. Fee increases limited to 4% per year.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "medium", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": []
+  },
+  {
+    "id": 19,
+    "title": "Startup SaaS Product - Founder Drafted",
+    "text": "We will provide you access to our software. You agree to pay us on time. If you don't pay we can cut off your access. We can change our pricing at any time. You agree not to share our software with others. If someone sues us because of how you use our product you will pay for it. We can stop providing the service whenever we want.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": null, "present": false},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": null, "present": false},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": ["sla", "liability", "renewal"]
+  },
+  {
+    "id": 20,
+    "title": "Legal Research Platform Agreement",
+    "text": "MUTUAL INDEMNIFICATION CLAUSE: Each party shall indemnify the other for third-party claims arising from its own gross negligence, willful misconduct, or material breach. Cap: USD 500,000 or 12 months fees (higher).\n\nSERVICE LEVEL: 99.5% uptime. Credits: 10% per 0.5% below target. Sole remedy for downtime.\n\nTERMINATION FOR CAUSE: 30-day notice with 30-day cure. No convenience termination before end of initial 1-year term.\n\nLIABILITY LIMITATION: Mutual cap at fees paid in prior 12 months. Consequential exclusion with standard carve-outs.\n\nCONFIDENTIALITY: 5-year term. Return or destroy in 30 days. Annual security certifications required.\n\nAUTOMATIC RENEWAL: Annual renewals, 60-day non-renewal notice. Price locked for initial term, CPI adjustments thereafter.\n\nPAYMENT TERMS: Net 45 days. Late fee 1% per month. 30-day dispute window. Escrow for amounts over $10,000.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "medium", "present": true},
+      "termination": {"risk": "medium", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "medium", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": []
+  },
+  {
+    "id": 21,
+    "title": "E-Commerce Integration Agreement",
+    "text": "INDEMNITY: You shall indemnify and hold us harmless from any claims, including those arising from your customers, arising from your use of our integration platform. No cap on your indemnification obligation.\n\nSERVICE LEVELS: We aim for 99% uptime. Credits available as sole remedy at our discretion.\n\nTERMINATION: We may terminate your access with 48 hours notice. You may terminate with 30 days notice.\n\nCONFIDENTIALITY: Mutual 2-year NDA. Standard exceptions.\n\nPAYMENT: Net 14 days. Late fee 2% per month. Annual pricing review.\n\nRENEWAL: Month-to-month contract after initial 1-year term. 30-day non-renewal notice.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": "medium", "present": true},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": null, "present": false},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "medium", "present": true},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": ["liability"]
+  },
+  {
+    "id": 22,
+    "title": "Payroll Processing Agreement",
+    "text": "INDEMNIFICATION: Processor shall indemnify Client for regulatory fines and penalties arising from Processor's errors in payroll processing. Cap: USD 5,000,000 or 24 months fees.\n\nSERVICE LEVELS: 99.9% uptime. Processing SLA: Payroll completed within 2 business days. Credits: 25% monthly for each SLA breach. Processor liability for late payroll payments limited to direct damages.\n\nTERMINATION: 30-day notice for cause with 30-day cure. 90-day notice for convenience. Processor provides 90-day transition assistance.\n\nLIABILITY: Cap at USD 5,000,000 or 24 months fees. Payroll error liability uncapped. Consequential damages excluded except for regulatory violations.\n\nCONFIDENTIALITY: Payroll data highly sensitive. 10-year term. SOC 2 Type II required.\n\nPAYMENT: Net 30 days. 1.5% monthly late fee. No suspension without 30-day notice.\n\nRENEWAL: Annual. 90-day non-renewal notice. Price increase limited to 4% per year.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 23,
+    "title": "AI/ML Platform Agreement - Asymmetric",
+    "text": "INDEMNIFICATION: Customer indemnifies Vendor against all claims arising from Customer's use of AI outputs and any reliance on AI predictions. Customer assumes all risk of AI model accuracy. Vendor has no indemnification obligations.\n\nMODEL PERFORMANCE: No guarantees on AI model accuracy or performance. Model outputs are provided as-is. No credits or remedies available for model underperformance.\n\nTERMINATION: Vendor may terminate if Customer's use violates acceptable use policy, immediately. Customer may terminate with 60 days notice and payment of remaining contract value.\n\nLIABILITY: Vendor's liability limited to $50,000 regardless of actual damages.\n\nCONFIDENTIALITY: Customer's training data may be used to improve Vendor's models unless Customer opts out in writing. Confidentiality of Customer data is maintained.\n\nSUBSCRIPTION AND RENEWAL: Annual subscription, auto-renews. Price may increase up to 20% per year without consent.\n\nPAYMENT: Annual upfront. No refunds. Net 7 days from invoice.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": "high", "present": true},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": "high", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "high", "present": true},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": []
+  },
+  {
+    "id": 24,
+    "title": "Cloud Infrastructure Agreement - AWS-style",
+    "text": "INDEMNIFICATION: AWS-style mutual indemnification for IP infringement by core services. Customer indemnifies for Customer-uploaded content and Customer applications. Each party controls its own defense.\n\nSERVICE LEVEL COMMITMENTS: Individual service SLAs apply per Service Addendum. Core compute: 99.99% uptime. Storage: 99.999999999% durability. Credits calculated per service per region.\n\nTERMINATION: Customer may terminate any service at any time. Vendor may suspend for payment failure with 30-day notice. Agreement terminates when all service addenda terminate.\n\nLIABILITY: Capped at fees paid in prior 12 months per service. Consequential damages excluded. Carve-outs for intentional acts and personal injury.\n\nCONFIDENTIALITY: Mutual NDA, 5 years post-disclosure. Customer data is Customer's confidential information.\n\nPAYMENT: Monthly consumption billing. Net 30 days. 1.5% late fee. Dispute window 60 days.\n\nRENEWAL: Services continue until terminated. No fixed renewal terms.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 25,
+    "title": "Supply Chain Finance Platform - Complex",
+    "text": "INDEMNIFICATION PROVISIONS\nSection 12.1 - Vendor Indemnification: Vendor shall indemnify Customer for regulatory violations attributable to Vendor's platform, capped at USD 10,000,000.\nSection 12.2 - Customer Indemnification: Customer shall indemnify Vendor for claims arising from Customer's financial transactions and data, without limitation.\n\nSERVICE LEVEL AGREEMENT\nCore platform: 99.9% uptime. Financial transaction processing: 99.99%. Credits per schedule attached.\n\nTERMINATION AND WIND-DOWN\n30-day cure period for breach. 90-day convenience termination. 6-month wind-down period for active transactions.\n\nLIABILITY\nMutual cap at USD 10,000,000 or 12 months fees, higher of two. Financial loss liability separate and uncapped for fraud.\n\nCONFIDENTIALITY\nFinancial data: 10-year term. Regulatory disclosure obligations. Return or destroy within 30 days.\n\nAUTO-RENEWAL\nAnnual, 90-day notice, 5% price cap.\n\nPAYMENT\nNet 30, standard late fee, dispute mechanism.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": []
+  },
+  {
+    "id": 26,
+    "title": "IoT Platform Agreement",
+    "text": "INDEMNITY CLAUSE: Vendor indemnifies Customer for hardware defects causing personal injury. Customer indemnifies Vendor for claims arising from Customer's deployment environment and end-user injuries.\n\nSERVICE AVAILABILITY: Platform API: 99.5% uptime. Device management portal: 99% uptime. OTA firmware updates completed within 24 hours of initiation.\n\nTERMINATION: 30-day notice for breach with cure. 60-day convenience. Device firmware continues functioning post-termination for 12 months.\n\nLIABILITY: Cap at higher of USD 500,000 or 12 months fees. Product liability excluded from cap. Consequential damages excluded.\n\nCONFIDENTIALITY: 5-year term. Device data treated as Customer confidential. Security by design principles.\n\nPAYMENT: Per-device subscription, net 30. Volume discounts. 1% late fee.\n\nRENEWAL: Annual, 60-day opt-out notice. Price changes capped at 5%.",
+    "labels": {
+      "indemnity": {"risk": "medium", "present": true},
+      "sla": {"risk": "medium", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 27,
+    "title": "Highly Unfavorable Quick-Click Agreement",
+    "text": "By using our service you agree to these terms. You indemnify us against anything that goes wrong. We are not liable for anything ever. We can change these terms at any time without notice. We can terminate your account at any time. Payment is due now and is non-refundable. Your data may be used for training our AI models. This agreement automatically renews and you cannot cancel without 6 months notice.",
+    "labels": {
+      "indemnity": {"risk": "high", "present": true},
+      "sla": {"risk": null, "present": false},
+      "termination": {"risk": "high", "present": true},
+      "liability": {"risk": "high", "present": true},
+      "confidentiality": {"risk": null, "present": false},
+      "renewal": {"risk": "high", "present": true},
+      "payment_terms": {"risk": "high", "present": true}
+    },
+    "overall_risk": "high",
+    "missing_clauses": ["sla", "confidentiality"]
+  },
+  {
+    "id": 28,
+    "title": "Digital Transformation Services Agreement",
+    "text": "SECTION 1: INDEMNIFICATION\nEach party shall indemnify and hold harmless the other for claims arising from its own acts or omissions. Mutual cap at 12-month fees. IP infemnification covered separately under Schedule B.\n\nSECTION 2: SERVICE LEVELS\nProject milestones as per Statement of Work. System availability post-deployment: 99.5% uptime. Credits per Schedule A.\n\nSECTION 3: TERMINATION\nFor cause: 30-day notice, 30-day cure. For convenience: 90-day notice with payment of completed milestones.\n\nSECTION 4: CONFIDENTIALITY\n5-year term. Return or destroy within 30 days of termination.\n\nSECTION 5: LIMITATION OF LIABILITY\nCap at 12-month fees. Consequential damages excluded with carve-outs for confidentiality and willful misconduct.\n\nSECTION 6: PAYMENT\nMilestone-based payments, net 30. 1.5% monthly late fee. Dispute window 15 days.\n\nSECTION 7: CONTRACT RENEWAL\nPost-implementation support renews annually with 60-day opt-out notice. Annual price cap 5%.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "medium", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "medium", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  },
+  {
+    "id": 29,
+    "title": "Network Security Services Agreement",
+    "text": "INDEMNIFICATION: Vendor indemnifies for claims arising from Vendor's tools damaging Customer infrastructure. Capped at USD 2,000,000. Customer indemnifies for unauthorized expansion of scope.\n\nSERVICE LEVELS: Security operations center: 24/7 monitoring. Alert response: 15 minutes. False positive rate: <5%. Monthly availability: 99.9%. Credits: 15% for each breach.\n\nTERMINATION: 30-day mutual notice for cause, 30-day cure. Immediate termination right for critical security incident. 90-day convenience notice.\n\nLIABILITY: USD 2,000,000 cap. Security incident liability is uncapped for Vendor's gross negligence.\n\nCONFIDENTIALITY: All security data 10-year term. Need-to-know restriction. ISO 27001 required. CJIS compliance where applicable.\n\nPAYMENT: Monthly retainer, net 30 days. Incident response billed separately at cost-plus-15%. 1.5% monthly late fee.\n\nRENEWAL: Annual, 90-day opt-out. Price increase capped at 5%.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "medium", "present": true},
+      "confidentiality": {"risk": "medium", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "medium",
+    "missing_clauses": []
+  },
+  {
+    "id": 30,
+    "title": "SaaS Reseller Agreement - Balanced",
+    "text": "MUTUAL INDEMNIFICATION: Each party shall indemnify the other for third-party claims arising from its own acts or omissions, capped at 12 months of net reseller fees.\n\nSERVICE LEVEL: Upstream SLA terms flow-through from Vendor to Reseller. Reseller credits mirror Vendor credits. 99.9% uptime commitment.\n\nTERMINATION: Either party may terminate for cause with 30-day notice and 30-day cure. For convenience: 90 days notice. 60-day customer transition support post-termination.\n\nLIABILITY: Mutual cap at 12 months net fees. Consequential damages excluded with carve-outs for data breaches and willful misconduct.\n\nCONFIDENTIALITY: 5-year term. Reseller customer data protected. Return or destroy within 30 days.\n\nRENEWAL: Annual, 90-day non-renewal notice. Price increases limited to Vendor price increases plus 2%.\n\nPAYMENT: Net 45 days on reseller invoices. Dispute window 30 days. Late fee 1% per month.",
+    "labels": {
+      "indemnity": {"risk": "low", "present": true},
+      "sla": {"risk": "low", "present": true},
+      "termination": {"risk": "low", "present": true},
+      "liability": {"risk": "low", "present": true},
+      "confidentiality": {"risk": "low", "present": true},
+      "renewal": {"risk": "low", "present": true},
+      "payment_terms": {"risk": "medium", "present": true}
+    },
+    "overall_risk": "low",
+    "missing_clauses": []
+  }
+]
