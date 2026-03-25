@@ -40,6 +40,7 @@ class Settings(BaseSettings):
     AI_PROVIDER: str = "mock"
     OPENAI_API_KEY: Optional[str] = None
     ANTHROPIC_API_KEY: Optional[str] = None
+    GROQ_API_KEY: Optional[str] = None
 
     # =========================
     # 📁 Paths

@@ -210,12 +210,15 @@ async def generate_explanation_and_suggestion(
         return await _call_openai(clause_type, clause_text, risk_level, risk_factors)
     elif provider == "anthropic" and settings.ANTHROPIC_API_KEY:
         return await _call_anthropic(clause_type, clause_text, risk_level, risk_factors)
+    elif provider == "groq" and settings.GROQ_API_KEY:
+        return await _call_groq(clause_type, clause_text, risk_level, risk_factors)
     else:
         return _mock_response(clause_type, risk_level)
 
 
 def _mock_response(clause_type: str, risk_level: str) -> Tuple[str, str]:
     """Return rule-based explanation and suggestion."""
+    print("⚠️ USING MOCK")
     type_responses = MOCK_EXPLANATIONS.get(clause_type, {})
     level_response = type_responses.get(risk_level)
     if level_response:
@@ -272,6 +275,39 @@ async def _call_anthropic(
         logger.error(f"Anthropic API error: {e}")
         return _mock_response(clause_type, risk_level)
 
+async def _call_groq(
+    clause_type: str, clause_text: str, risk_level: str, risk_factors: list
+) -> Tuple[str, str]:
+    """Call Groq API for explanation and suggestion."""
+    try:
+        print("🔥 USING GROQ AI")
+        from openai import AsyncOpenAI
+
+        client = AsyncOpenAI(
+            api_key=settings.GROQ_API_KEY,
+            base_url="https://api.groq.com/openai/v1"  # 🔥 IMPORTANT
+        )
+
+        prompt = _build_prompt(clause_type, clause_text, risk_level, risk_factors)
+
+        response = await client.chat.completions.create(
+            model="llama-3.1-8b-instant",  # 🔥 Best model on Groq
+            messages=[
+                {
+                    "role": "system",
+                    "content": "You are a senior contract lawyer specializing in commercial agreements. Provide concise, actionable analysis."
+                },
+                {"role": "user", "content": prompt},
+            ],
+            max_tokens=600,
+            temperature=0.3,
+        )
+
+        return _parse_llm_response(response.choices[0].message.content)
+
+    except Exception as e:
+        logger.error(f"Groq API error: {e}")
+        return _mock_response(clause_type, risk_level)
 
 def _build_prompt(clause_type: str, clause_text: str, risk_level: str, risk_factors: list) -> str:
     factors_str = "\n".join(f"- {f}" for f in risk_factors)

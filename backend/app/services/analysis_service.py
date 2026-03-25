@@ -76,6 +76,7 @@ async def analyze_contract(
         # Step 3: LLM explanations (optional)
         if generate_ai:
             for clause in clause_objects:
+                print("🔥 CALLING LLM")   # DEBUG
                 if clause.risk_level in (RiskLevel.HIGH, RiskLevel.MEDIUM):
                     try:
                         explanation, suggestion = (
