@@ -36,3 +36,5 @@ uploads/
 # Tests
 .pytest_cache/
 tests/evaluation_results.json
+
+Sample/
